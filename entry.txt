@@ -1,0 +1,1 @@
+Nobody remembers their password; we just reset it every time and pretend the system is secure.
