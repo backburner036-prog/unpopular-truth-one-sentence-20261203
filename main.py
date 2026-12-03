@@ -38,3 +38,9 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revisi fixer (Habibie, 2026-12-03): dokumentasi gate validasi di bawah ini.
+# Gate 1 - panjang: kalimat harus 1-200 karakter, dihitung apa adanya.
+# Gate 2 - kata: maksimal 25 kata, dipisah spasi sederhana.
+# Gate 3 - satu baris: tidak boleh ada newline di tengah kalimat.
+# Pesan error dibuat eksplisit per gate supaya gagalnya ketahuan gate yang mana.
